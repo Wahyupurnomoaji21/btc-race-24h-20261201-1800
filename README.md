@@ -33,7 +33,7 @@ through chop and only buys a breakout that has already proved itself:
 | Net PnL | **+$30.76** |
 | Trades | 2 (1 round trip) |
 | Max drawdown | 1.22% |
-| Net PnL at 2x fees | (see grade output) |
+| Net PnL at 2x fees | **+$29.94** |
 
 Robustness: the same rule on the unrelated 4h surrogate window scores
 **+$9.32** (1 trade, 0.95% max drawdown), and per-240-bar block PnL on
